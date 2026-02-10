@@ -1,0 +1,8 @@
+﻿  Bank Extension2.cpp
+D:\ديسك دير\محمد ابو هدهود\08 Algorithms Problem Solving  Level 04\Projects\Bank Extension2\Bank Extension2\Bank Extension2.cpp(1018,10): warning C4129: 'M': unrecognized character escape sequence
+D:\ديسك دير\محمد ابو هدهود\08 Algorithms Problem Solving  Level 04\Projects\Bank Extension2\Bank Extension2\Bank Extension2.cpp(562,1): warning C4715: 'DepositBalanceToClientByAccountNumber': not all control paths return a value
+D:\ديسك دير\محمد ابو هدهود\08 Algorithms Problem Solving  Level 04\Projects\Bank Extension2\Bank Extension2\Bank Extension2.cpp(541,1): warning C4715: 'UpdateUserByUsername': not all control paths return a value
+D:\ديسك دير\محمد ابو هدهود\08 Algorithms Problem Solving  Level 04\Projects\Bank Extension2\Bank Extension2\Bank Extension2.cpp(477,1): warning C4715: 'DeleteClientByAccountNumber': not all control paths return a value
+D:\ديسك دير\محمد ابو هدهود\08 Algorithms Problem Solving  Level 04\Projects\Bank Extension2\Bank Extension2\Bank Extension2.cpp(510,1): warning C4715: 'UpdateClientByAccountNumber': not all control paths return a value
+D:\ديسك دير\محمد ابو هدهود\08 Algorithms Problem Solving  Level 04\Projects\Bank Extension2\Bank Extension2\Bank Extension2.cpp(964,1): warning C4715: 'DeleteUserByUsername': not all control paths return a value
+  Bank Extension2.vcxproj -> D:\ديسك دير\محمد ابو هدهود\08 Algorithms Problem Solving  Level 04\Projects\Bank Extension2\x64\Debug\Bank Extension2.exe
